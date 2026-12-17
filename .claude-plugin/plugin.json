@@ -3,8 +3,6 @@
   "version": "0.5.0",
   "description": "RunAPI Fish Audio skill for account-owned voice resources and speech generation across coding agents",
   "skills": [
-    {
-      "path": "skills/fish-audio/SKILL.md"
-    }
+    "./skills/fish-audio"
   ]
 }
